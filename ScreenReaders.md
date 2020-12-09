@@ -17,11 +17,11 @@ Control+Windows+Return
 
 The versions in later 2019 even include a helpful tutorial that opens until you select to stop it via a checkbox.
 
-#### JAWS (Job Access With Speech)
+### JAWS (Job Access With Speech)
 This has been the defacto screen reader for Windows for decades with a few more popping up and dying off over this span of time.
 It is commercial software and until recently, it was very expensive ($900 to $1500).  For home users, there is a subscription model of $90 per year.
 
-#### NVDA (Non-Visual Desktop Access)
+### NVDA (Non-Visual Desktop Access)
 An open source screen reader made by programmers for Windows.  Basic, fast and strong support for programmers.
 
 ## MacOS

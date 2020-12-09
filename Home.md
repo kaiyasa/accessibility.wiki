@@ -29,4 +29,4 @@ are either very hard to impossible to use or lower level GUI  programs are just 
 
 Thus even being dragons within, a terminal will eventually be your best friend.
 
-[link Read more on using screen readers with terminals on different system](Terminals.md)
+[link Read more on using screen readers with terminals on different system](Terminals)
