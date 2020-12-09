@@ -1,17 +1,32 @@
-Welcome
-=======
+# Welcome
 
-I am a long time software developer and I have an eye disease called Retinitis Pigmentosa.  It comes in a few variants and I followed the path of having low vision all my life until my mid 40s.  I suffered a sudden and rapid decline in my vision and lost much of it in two years.  So, it has been a few years now and I struggle to adapt and regain my independence and a feeling of self-worth.  However, I think I am succeeding if slowly.
+Hopefully this will be a useful repository of knowledge someday.
+I intend to focus on development of software and content practices and tools with a specialty
+on how the blind person wanting to add development of such things to his or her skill set.
+
+## Screen Readers
+
+This is a software package which operates between the user
+and the computer system (applications, web browser and operating system).
+Its primary task is to provide a set of tools and methods to traverse, query
+and interact with a wide variety of programs.  The main methods of "output" of a screen reader is speech or braille with much of the user's control of the inspection and navigation of a program being conveyed via some kind of keyboard.
+
+With each operating system being quite unique in its implementation and support of accessible interfaces, a screen reader is highly tied to the OS and thus you rarely find one support multiple systems.
+
+[link Read more about screen readers](ScreenReaders.md)
 
 
-# Accessibility and the Computer
+## The Terminal
 
-Honestly, I am shocked and horrified at the state of computer accessibility (and electronics in general).  The software and hardware is so advanced and powerful now that it should be straightforward to have these features.  We have 30+ years of "art" to draw on due to the major use of graphical user interfaces since the 1990s.  But no, it is my opinion that less than 10% of software is even marginally accessible.
+The screen of text is iconic in computer even with all these decades of the graphical user interface
+(GUI).  It is a source of great power, confusion, mystery and danger.  Also, it is one of the more natural forms of user interface for the blind
+and screen readers.  Sadly, the support for terminals was atrophied in screen readers
+due to these GUIs and how especially difficult it is to use them.
+However, the typical software developer still uses  a terminal in the daily toolbox of
+programs.  As a blind developer, this is especially true as the GUI counterparts
+are either very hard to impossible to use or lower level GUI  programs are just plain inaccessible.
 
-## Why?
 
-[place long winded rant here]
+Thus even being dragons within, a terminal will eventually be your best friend.
 
-# Let's Start
-
-Here is a disorganized array of topics I am covering so far
+[link Read more on using screen readers with terminals on different system](Terminals.md)
