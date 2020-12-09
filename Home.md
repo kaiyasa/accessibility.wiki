@@ -13,7 +13,7 @@ and interact with a wide variety of programs.  The main methods of "output" of a
 
 With each operating system being quite unique in its implementation and support of accessible interfaces, a screen reader is highly tied to the OS and thus you rarely find one support multiple systems.
 
-[link Read more about screen readers](ScreenReaders.md)
+[link Read more about screen readers](ScreenReaders)
 
 
 ## The Terminal
