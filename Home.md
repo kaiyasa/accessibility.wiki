@@ -1,8 +1,7 @@
 # Welcome
 
 Hopefully this will be a useful repository of knowledge someday.
-I intend to focus on development of software and content practices and tools with a specialty
-on how the blind person wanting to add development of such things to his or her skill set.
+I intend to focus on development of software and content practices and tools with a specialty focus on how a blind person can participate.
 
 ## Screen Readers
 
