@@ -7,7 +7,7 @@ Most functions revolve around using the key pad and various modifier keys to pro
 Focus: review cursor movement on current navigator object
 ### Line by line reading, top numbered row of the key pad, 
 
-|| modifier: none |
+|Key Pad| modifier: none |
 |---|---|
 |7| previous line |
 |8| current line |
