@@ -6,10 +6,11 @@ TODO: find or implement "find (again) pattern in screen and move review cursor"
 Most functions revolve around using the key pad and various modifier keys to provide a fairly logical grid of functionality.  You must hae the NumLock on for these to work.  I highly recommend that some effort be exerted to learn these hotkeys and their function as they will build up a skill set of quick and confident navigation of text.
 Focus: review cursor movement on current navigator object
 Line by line reading, top numbered row of the key pad, 
-modifier: none
-7, previous line
-8, current line
-KeyPad 9, next line
+
+|| modifier: none
+|7| previous line
+|8| current line
+|9| next line
 
 Modifier: SHIFT
 7, top line
